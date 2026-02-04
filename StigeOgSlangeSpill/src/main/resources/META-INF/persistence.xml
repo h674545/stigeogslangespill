@@ -16,13 +16,13 @@
                       value="org.postgresql.Driver"/>
 
             <property name="jakarta.persistence.jdbc.url"
-                      value="jdbc:postgresql://ider-database.westeurope.cloudapp.azure.com:5433/h674545"/>
+                      value="jdbc:postgresql://host:port/brukernavn"/>
 
             <property name="jakarta.persistence.jdbc.user"
-                      value="h674545"/>
+                      value="brukernavn"/>
 
             <property name="jakarta.persistence.jdbc.password"
-                      value="Saturn120536!"/>
+                      value="passord"/>
 
             <property name="hibernate.dialect"
                       value="org.hibernate.dialect.PostgreSQLDialect"/>
